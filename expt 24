@@ -1,0 +1,23 @@
+Sudo apt-get upgrade
+Sudo apt install binutils
+cd Downloads
+ls
+cd
+Wget https://raw.githubusercontent.com/iBotPeaches/Apktool/Master/scripts/linux/apktool
+Wget https://bit bucket.org/iBotPeaches/apktool/downloads 
+Ls
+Wget https://bitbucket.org/iBotPeaches/apktool/downloads/apktool_2.12.0.jar
+Apktool apktool_2.12.0.jar Desktop Documents downloads Music 
+Mv apktool_2.12.0.jar apktool.jar
+Sudo mv apktool apktool.jar /usr/local/bin
+Cd/usr/local/bin
+Chmod +x *
+Cd
+Cd Downloads
+Ls
+Chmod 777 Snaptube_20250828.apk
+Apktool d Snaptube_20250828.apk
+Cd downloads 
+Downloads Hola-setup-c-soft.exx ru.zdevs.zarchiver_1.0.10 ru.zdevs.zarchiver_1.0.10 Snaptube_20250828 Snaptube_20250828.apk
+Chmod 777 Snaptube_20250828
+Apktool d -f Snaptube_20250828
